@@ -1,0 +1,7 @@
+pwd--Enlists the current working directory
+cd-- Change the directory
+mkdir--Make a new directory
+ls--List the folders and files in a particular dir
+cd..--used to go back
+Vim --<file Name>.extension to create a file
+git init --Initialises an empty git repository in the current working directory
